@@ -16,6 +16,12 @@ docker build -t price-tracker .
 docker run --rm -v $(pwd):/app price-tracker
 ```
 
+> [!NOTE]
+> **Windows PowerShell users:** Replace `$(pwd)` with `${PWD}` when mounting the volume:
+> ```powershell
+> docker run --rm -v ${PWD}:/app price-tracker
+> ```
+
 ### Local Python
 ```bash
 pip install -r requirements.txt
