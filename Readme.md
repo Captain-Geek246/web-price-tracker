@@ -14,8 +14,10 @@ A lightweight, containerized Python automation tool that scrapes product prices 
 ```bash
 docker build -t price-tracker .
 docker run --rm -v $(pwd):/app price-tracker
+```
 
 ### Local Python
 ```bash
 pip install -r requirements.txt
 python tracker.py
+```
